@@ -1,4 +1,4 @@
-# Trackle Utils Features v4.0.3
+# Trackle Utils Features v4.0.4
 
 Complete documentation can be found [here](https://trackle-iot.github.io/trackle-utils-esp-idf/).
 
