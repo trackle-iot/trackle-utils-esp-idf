@@ -1,0 +1,9 @@
+version: "4.0.3"
+description: Trackle cloud properties and notifications helpers for ESP-IDF
+url: https://github.com/trackle-iot/trackle-utils
+repository: https://github.com/trackle-iot/trackle-utils.git
+documentation: https://trackle-iot.github.io/trackle-utils-esp-idf/
+sbom:
+  supplier: 'Organization: IOTREADY S.r.l.'
+  repository: https://github.com/trackle-iot/trackle-utils.git
+  purl: pkg:github/trackle-iot/trackle-utils@v{}
